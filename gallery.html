@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery & Shop — Cade Bennett Tattoo | AK Tattoo, Anchorage Alaska</title>
+<meta name="description" content="Tattoo portfolio and shop photos from Cade Bennett at AK Tattoo, 409 W Northern Lights Blvd, Anchorage Alaska. Alaska wildlife, landscape, black & grey, neo-traditional, realism and color tattoos.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://cadebennett.com/gallery.html">
+<meta property="og:title" content="Gallery — Cade Bennett Tattoo | Anchorage, AK">
+<meta property="og:description" content="Tattoo portfolio and shop photos. AK Tattoo, 409 W Northern Lights Blvd, Anchorage Alaska.">
+<meta property="og:image" content="https://cadebennett.com/DSC07056.jpeg">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+:root{
+  --bone:#f5f0e8;--bone2:#ede7dc;--ink:#141210;--ink2:#1e1b18;
+  --ash:#9e9890;--gold:#d4a017;--gold2:#b8880f;
+  --w:clamp(320px,92vw,1160px)
+}
+body{font-family:'Cormorant Garamond',serif;background:var(--bone);color:var(--ink);cursor:crosshair;overflow-x:hidden}
+body::after{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.72' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23g)' opacity='0.045'/%3E%3C/svg%3E");pointer-events:none;z-index:9000;opacity:.6}
+a{color:inherit;text-decoration:none}
+img{display:block}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:500;background:var(--ink);display:flex;align-items:center;justify-content:space-between;padding:1.1rem clamp(1.4rem,4vw,3rem);gap:1rem}
+.nav-logo{font-family:'Bebas Neue',sans-serif;font-size:clamp(1.1rem,2vw,1.35rem);letter-spacing:.18em;color:var(--bone);white-space:nowrap}
+.nav-links{display:flex;gap:2.5rem;list-style:none}
+.nav-links a{font-family:'Cormorant Garamond',serif;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(245,240,232,.38);transition:color .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--gold)}
+.nav-right{display:flex;align-items:center;gap:1rem;flex-shrink:0}
+
+/* Sweep button */
+.btn-sweep{font-family:'Bebas Neue',sans-serif;font-size:.88rem;letter-spacing:.2em;padding:.55rem 1.5rem;white-space:nowrap;display:inline-flex;align-items:center;border:2px solid var(--gold);background:transparent;position:relative;overflow:hidden;transition:color .25s;cursor:crosshair;text-decoration:none}
+.btn-sweep::before{content:'';position:absolute;inset:0;background:var(--gold);transform:translateX(-102%);transition:transform .28s cubic-bezier(.22,1,.36,1);z-index:0}
+.btn-sweep span{position:relative;z-index:1}
+.btn-sweep:hover::before{transform:translateX(0)}
+.btn-sweep-dark{color:var(--bone)}
+.btn-sweep-dark:hover{color:var(--ink)}
+
+.nav-portrait{width:38px;height:38px;border-radius:50%;overflow:hidden;border:2px solid var(--gold);flex-shrink:0}
+.nav-portrait img{width:100%;height:100%;object-fit:cover;object-position:center top}
+@media(max-width:640px){.nav-links{display:none}}
+
+/* PAGE HEADER */
+.page-header{padding:8rem clamp(1.5rem,4vw,3rem) 3rem;background:var(--ink);border-bottom:2px solid var(--gold)}
+.page-header-inner{width:var(--w);margin-inline:auto;display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:1.5rem}
+.ph-sup{font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.6rem}
+.ph-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(3rem,8vw,7rem);letter-spacing:.04em;line-height:.9;color:var(--bone)}
+.ph-title span{color:var(--gold)}
+.ph-back{font-family:'Cormorant Garamond',serif;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(245,240,232,.38);border-bottom:1px solid rgba(245,240,232,.2);transition:color .2s;white-space:nowrap;align-self:flex-end}
+.ph-back:hover{color:var(--gold);border-color:var(--gold)}
+
+/* SECTION LABELS */
+.wrap{width:var(--w);margin-inline:auto}
+.sec-label{font-family:'Bebas Neue',sans-serif;font-size:.78rem;letter-spacing:.3em;color:var(--gold);display:block;margin-bottom:1.2rem;padding-top:clamp(3rem,6vw,5rem)}
+.sec-divider{border:none;border-top:1.5px solid var(--ink);margin-bottom:2.5rem}
+
+/* ── UNIFORM SQUARE GRID ─────────────────────────────────
+   All images same size square boxes, 4 per row desktop
+   3 per row tablet, 2 per row mobile
+*/
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:4px;
+}
+.g-item{
+  aspect-ratio:1;
+  overflow:hidden;
+  position:relative;
+  cursor:crosshair;
+  background:var(--bone2);
+}
+.g-item img{
+  width:100%;height:100%;
+  object-fit:cover;object-position:center;
+  transition:transform .5s cubic-bezier(.25,.46,.45,.94);
+  display:block;
+}
+.g-item:hover img{transform:scale(1.05)}
+
+/* hover caption */
+.g-cap{
+  position:absolute;bottom:0;left:0;right:0;
+  background:linear-gradient(transparent,rgba(20,18,16,.88));
+  padding:2rem 1rem .8rem;
+  transform:translateY(100%);
+  transition:transform .3s;
+}
+.g-item:hover .g-cap{transform:translateY(0)}
+.g-cap-style{font-family:'Cormorant Garamond',serif;font-size:.6rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:.2rem}
+.g-cap-name{font-family:'Bebas Neue',sans-serif;font-size:.95rem;letter-spacing:.1em;color:var(--bone)}
+
+@media(max-width:900px){.gallery-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:580px){.gallery-grid{grid-template-columns:repeat(2,1fr);gap:3px}}
+
+/* ── LIGHTBOX ────────────────────────────────────────────
+   Fullscreen overlay — shows true image size
+   Click arrows or use keyboard to cycle
+*/
+.lightbox{
+  position:fixed;inset:0;
+  background:rgba(10,9,8,.96);
+  z-index:8000;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  cursor:default;
+}
+.lightbox.open{display:flex}
+
+.lb-img-wrap{
+  position:relative;
+  max-width:92vw;
+  max-height:92vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.lb-img-wrap img{
+  max-width:92vw;
+  max-height:92vh;
+  width:auto;
+  height:auto;
+  object-fit:contain;
+  display:block;
+  user-select:none;
+}
+
+/* Fade transition */
+.lb-img-wrap img{transition:opacity .2s ease}
+.lb-img-wrap img.fading{opacity:0}
+
+/* Close button */
+.lb-close{
+  position:fixed;top:1.5rem;right:1.8rem;
+  width:44px;height:44px;
+  background:rgba(245,240,232,.1);
+  border:1px solid rgba(245,240,232,.2);
+  color:var(--bone);
+  font-size:1.4rem;line-height:1;
+  display:flex;align-items:center;justify-content:center;
+  cursor:pointer;
+  transition:background .2s;
+  z-index:8010;
+}
+.lb-close:hover{background:rgba(245,240,232,.2)}
+
+/* Arrow buttons */
+.lb-arrow{
+  position:fixed;top:50%;transform:translateY(-50%);
+  width:52px;height:52px;
+  background:rgba(245,240,232,.08);
+  border:1px solid rgba(245,240,232,.15);
+  color:var(--bone);
+  font-family:'Bebas Neue',sans-serif;
+  font-size:1.4rem;line-height:1;
+  display:flex;align-items:center;justify-content:center;
+  cursor:pointer;
+  transition:background .2s;
+  z-index:8010;
+  user-select:none;
+}
+.lb-arrow:hover{background:rgba(212,160,23,.3);border-color:var(--gold)}
+.lb-prev{left:1.2rem}
+.lb-next{right:1.2rem}
+
+/* Counter */
+.lb-counter{
+  position:fixed;bottom:1.5rem;left:50%;transform:translateX(-50%);
+  font-family:'Bebas Neue',sans-serif;font-size:.78rem;letter-spacing:.28em;
+  color:rgba(245,240,232,.4);
+  z-index:8010;
+}
+
+/* Caption in lightbox */
+.lb-caption{
+  position:fixed;bottom:3.5rem;left:50%;transform:translateX(-50%);
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:.85rem;letter-spacing:.1em;
+  color:rgba(245,240,232,.5);
+  text-align:center;
+  z-index:8010;
+  white-space:nowrap;
+}
+
+/* BOOK CTA BAND */
+.book-band{background:var(--ink2);padding:clamp(3rem,6vw,5rem) clamp(1.5rem,4vw,3rem);margin-top:clamp(3rem,6vw,5rem);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:2rem;border-top:2px solid var(--gold)}
+.book-band h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2rem,5vw,4rem);letter-spacing:.05em;color:var(--bone);line-height:.95}
+.book-band h2 span{color:var(--gold)}
+.book-band-links{display:flex;gap:1.5rem;flex-wrap:wrap;align-items:center}
+.bb-secondary{font-family:'Cormorant Garamond',serif;font-size:.85rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(245,240,232,.45);border-bottom:1px solid rgba(245,240,232,.2);transition:color .2s}
+.bb-secondary:hover{color:var(--gold);border-color:var(--gold)}
+
+/* FOOTER */
+footer{background:var(--ink);padding:2.8rem clamp(1.5rem,4vw,3rem);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.5rem;border-top:2px solid var(--gold)}
+.ft-name{font-family:'Bebas Neue',sans-serif;font-size:1.2rem;letter-spacing:.18em;color:var(--bone)}
+.ft-links{display:flex;gap:2rem;flex-wrap:wrap}
+.ft-links a{font-family:'Cormorant Garamond',serif;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,240,232,.3);transition:color .2s}
+.ft-links a:hover{color:var(--gold)}
+.ft-copy{font-family:'Cormorant Garamond',serif;font-size:.7rem;color:rgba(245,240,232,.18);letter-spacing:.1em;width:100%}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+  <button class="lb-arrow lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+  <div class="lb-img-wrap">
+    <img id="lbImg" src="" alt="">
+  </div>
+  <button class="lb-arrow lb-next" id="lbNext" aria-label="Next">›</button>
+  <div class="lb-caption" id="lbCaption"></div>
+  <div class="lb-counter" id="lbCounter"></div>
+</div>
+
+<!-- NAV -->
+<nav aria-label="Main navigation">
+  <a href="index.html" class="nav-logo">Cade Bennett</a>
+  <ul class="nav-links">
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="gallery.html" class="active">Gallery</a></li>
+    <li><a href="index.html#booking">Booking</a></li>
+    <li><a href="index.html#faq">FAQ</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="index.html#booking" class="btn-sweep btn-sweep-dark"><span>Walk In / Book</span></a>
+    <div class="nav-portrait">
+      <img src="cade-bennett-tattoo-artist-anchorage-alaska-ak-tattoo-station.jpeg" alt="Cade Bennett tattoo artist at AK Tattoo Anchorage Alaska — station with Alaska paintings" loading="eager" width="38" height="38">
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<header class="page-header">
+  <div class="page-header-inner">
+    <div>
+      <span class="ph-sup">Cade Bennett — AK Tattoo, Anchorage</span>
+      <h1 class="ph-title">GALLERY &<br><span>SHOP</span></h1>
+    </div>
+    <a href="index.html" class="ph-back">← Back to home</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- TATTOO WORK -->
+  <div class="wrap">
+    <span class="sec-label reveal">Tattoo Work</span>
+    <hr class="sec-divider">
+  </div>
+  <div class="wrap">
+    <div class="gallery-grid reveal" id="tattooGrid">
+      <div class="g-item" data-caption="Cross & Floral · Black & Grey">
+        <img src="cross-floral-black-grey-tattoo-anchorage-ak-cade-bennett.jpeg" alt="Cross and floral black and grey tattoo on arm — Cade Bennett, tattoo artist Anchorage Alaska" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Black & Grey · Arm</p><p class="g-cap-name">Cross & Floral</p></div>
+      </div>
+      <div class="g-item" data-caption="Alaska Landscape · Black & Grey">
+        <img src="alaska-salmon-landscape-forget-me-not-tattoo-anchorage-cade-bennett.jpeg" alt="Alaska salmon and forget-me-not landscape tattoo — Cade Bennett, AK Tattoo Anchorage Alaska" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Black & Grey · Thigh</p><p class="g-cap-name">Alaska Landscape</p></div>
+      </div>
+      <div class="g-item" data-caption="Dragons · Black & Grey">
+        <img src="dragon-black-grey-neck-tattoo-anchorage-alaska-cade-bennett.jpeg" alt="Dragon black and grey neck tattoo — Cade Bennett, tattoo artist Anchorage AK" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Black & Grey · Neck</p><p class="g-cap-name">Dragons</p></div>
+      </div>
+      <div class="g-item" data-caption="Caribou Skull · Black & Grey">
+        <img src="caribou-skull-antlers-alaska-wildlife-tattoo-anchorage-cade-bennett.jpeg" alt="Caribou skull with antlers Alaska wildlife tattoo — Cade Bennett, AK Tattoo Anchorage" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Black & Grey · Leg</p><p class="g-cap-name">Caribou Skull</p></div>
+      </div>
+      <div class="g-item" data-caption="Wolf Paw & Mountains · Black & Grey">
+        <img src="wolf-paw-alaska-mountain-tattoo-anchorage-cade-bennett.jpeg" alt="Wolf paw print Alaska mountain silhouette tattoo — Cade Bennett, tattoo Anchorage Alaska" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Black & Grey · Chest</p><p class="g-cap-name">Paw & Mountains</p></div>
+      </div>
+      <div class="g-item" data-caption="Animal Skull · Black & Grey">
+        <img src="skull-black-grey-shoulder-tattoo-anchorage-alaska-cade-bennett.jpeg" alt="Animal skull black and grey tattoo on shoulder — Cade Bennett, AK Tattoo Anchorage AK" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Black & Grey · Shoulder</p><p class="g-cap-name">Skull</p></div>
+      </div>
+      <div class="g-item" data-caption="Soundwave · Black Work">
+        <img src="soundwave-heartbeat-forearm-tattoo-anchorage-alaska-cade-bennett.jpeg" alt="Soundwave heartbeat forearm tattoo black linework — Cade Bennett, tattoo artist Anchorage AK" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Black Work · Forearm</p><p class="g-cap-name">Soundwave</p></div>
+      </div>
+      <div class="g-item" data-caption="Constellation · Fine Line">
+        <img src="big-dipper-constellation-fine-line-tattoo-anchorage-cade-bennett.jpeg" alt="Big Dipper constellation fine line tattoo — Cade Bennett, AK Tattoo Anchorage Alaska" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Fine Line · Chest</p><p class="g-cap-name">Constellation</p></div>
+      </div>
+      <div class="g-item" data-caption="Alaska Scene · Black & Grey">
+        <img src="alaska-mountain-landscape-forget-me-not-arm-tattoo-anchorage-cade-bennett.jpeg" alt="Alaska mountain landscape forget-me-nots black and grey arm tattoo — Cade Bennett Anchorage" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Black & Grey · Arm</p><p class="g-cap-name">Alaska Scene</p></div>
+      </div>
+      <div class="g-item" data-caption="Blue Fox · Color">
+        <img src="blue-fox-color-tattoo-anchorage-alaska-cade-bennett.jpeg" alt="Blue fox color tattoo on thigh — Cade Bennett, color tattoo artist AK Tattoo Anchorage Alaska" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Color · Thigh</p><p class="g-cap-name">Blue Fox</p></div>
+      </div>
+      <div class="g-item" data-caption="Pumpkin & Moon · Black & Grey">
+        <img src="pumpkin-moon-halloween-black-grey-tattoo-anchorage-cade-bennett.jpeg" alt="Pumpkin moon Halloween black and grey leg tattoo — Cade Bennett, AK Tattoo Anchorage AK" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Black & Grey · Leg</p><p class="g-cap-name">Pumpkin & Moon</p></div>
+      </div>
+      <div class="g-item" data-caption="Botanical Sprig · Fine Line">
+        <img src="fine-line-botanical-floral-tattoo-anchorage-alaska-cade-bennett.jpeg" alt="Fine line botanical floral sprig tattoo — Cade Bennett, fine line tattoo Anchorage Alaska" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Fine Line · Thigh</p><p class="g-cap-name">Botanical Sprig</p></div>
+      </div>
+      <div class="g-item" data-caption="Hello Kitty · Line Work">
+        <img src="hello-kitty-neo-traditional-tattoo-anchorage-alaska-cade-bennett.jpeg" alt="Hello Kitty neo-traditional line work tattoo — Cade Bennett, Anchorage tattoo artist AK Tattoo" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Line Work · Arm</p><p class="g-cap-name">Hello Kitty</p></div>
+      </div>
+      <div class="g-item" data-caption="Alaska Flash Sheet">
+        <img src="alaska-wildlife-tattoo-flash-sheet-anchorage-cade-bennett.jpeg" alt="Alaska wildlife tattoo flash sheet — Cade Bennett, walk-in tattoos AK Tattoo Anchorage" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Flash · Available Now</p><p class="g-cap-name">Alaska Flash Sheet</p></div>
+      </div>
+      <div class="g-item" data-caption="Fantasy Color · Thigh">
+        <img src="fantasy-color-tattoo-anchorage-alaska-cade-bennett.jpeg" alt="Fantasy color tattoo thigh — Cade Bennett, color tattoo artist Anchorage Alaska AK Tattoo" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Color · Thigh</p><p class="g-cap-name">Fantasy Color</p></div>
+      </div>
+      <div class="g-item" data-caption="Fireweed Alaska · Black & Grey">
+        <img src="alaska-fireweed-landscape-arm-tattoo-anchorage-cade-bennett.jpeg" alt="Alaska fireweed landscape arm tattoo — Cade Bennett, Alaska tattoo artist Anchorage AK" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Black & Grey · Arm</p><p class="g-cap-name">Fireweed Alaska</p></div>
+      </div>
+      <div class="g-item" data-caption="As You Are · Script">
+        <img src="script-nape-neck-tattoo-anchorage-alaska-cade-bennett.jpeg" alt="Script nape of neck tattoo as you are — Cade Bennett, script tattoo Anchorage Alaska" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Script · Nape</p><p class="g-cap-name">As You Are</p></div>
+      </div>
+      <div class="g-item" data-caption="Script · Forearm">
+        <img src="script-forearm-tattoo-fine-line-anchorage-cade-bennett.jpeg" alt="Script forearm tattoo fine line — Cade Bennett, tattoo artist AK Tattoo Anchorage AK" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Script · Forearm</p><p class="g-cap-name">Script Work</p></div>
+      </div>
+      <div class="g-item" data-caption="Finger Tattoos · Dot Work">
+        <img src="finger-dot-work-tattoo-anchorage-alaska-cade-bennett.jpeg" alt="Finger dot work tattoos — Cade Bennett, small tattoos Anchorage Alaska AK Tattoo" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Dot Work · Fingers</p><p class="g-cap-name">Finger Tattoos</p></div>
+      </div>
+      <div class="g-item" data-caption="Constellation Fingers · Fine Line">
+        <img src="constellation-finger-tattoo-fine-line-anchorage-cade-bennett.jpeg" alt="Constellation finger tattoo fine line — Cade Bennett, fine line tattoo artist Anchorage AK" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Fine Line · Fingers</p><p class="g-cap-name">Constellation Fingers</p></div>
+      </div>
+      <div class="g-item" data-caption="Spider & Umbrella · Color">
+        <img src="spider-umbrella-corp-forearm-tattoo-anchorage-cade-bennett.jpeg" alt="Spider Umbrella Corp forearm tattoo — Cade Bennett, custom tattoo AK Tattoo Anchorage Alaska" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Color · Forearm</p><p class="g-cap-name">Spider</p></div>
+      </div>
+      <div class="g-item" data-caption="Original Design">
+        <img src="custom-original-tattoo-design-anchorage-alaska-cade-bennett.jpeg" alt="Custom original design tattoo — Cade Bennett, custom tattoo artist AK Tattoo Anchorage AK" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Custom Work</p><p class="g-cap-name">Original Design</p></div>
+      </div>
+      <div class="g-item" data-caption="Totem · Black & Grey">
+        <img src="totem-style-black-grey-leg-tattoo-anchorage-alaska-cade-bennett.jpeg" alt="Totem style black and grey leg tattoo — Cade Bennett, Alaska tattoo artist Anchorage AK" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Black & Grey · Leg</p><p class="g-cap-name">Totem</p></div>
+      </div>
+      <div class="g-item" data-caption="Tribal · Lower Back">
+        <img src="tribal-lower-back-tattoo-anchorage-alaska-cade-bennett.jpeg" alt="Tribal lower back tattoo — Cade Bennett, tattoo artist AK Tattoo 409 W Northern Lights Anchorage" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Tribal · Lower Back</p><p class="g-cap-name">Tribal</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SHOP PHOTOS -->
+  <div class="wrap">
+    <span class="sec-label reveal">The Shop — AK Tattoo, Anchorage</span>
+    <hr class="sec-divider">
+  </div>
+  <div class="wrap">
+    <div class="gallery-grid reveal" id="shopGrid">
+      <div class="g-item" data-caption="AK Tattoo Interior">
+        <img src="ak-tattoo-anchorage-interior-multiple-artists-studio-alaska.jpeg" alt="AK Tattoo Anchorage interior multiple artists working — professional tattoo studio Alaska" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Shop Interior</p><p class="g-cap-name">The Studio</p></div>
+      </div>
+      <div class="g-item" data-caption="Cade's Station">
+        <img src="cade-bennett-tattoo-station-ak-tattoo-anchorage-alaska-flash.jpeg" alt="Cade Bennett tattoo station AK Tattoo Anchorage — Alaska art and flash sheets on the wall" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">The Station</p><p class="g-cap-name">Cade's Setup</p></div>
+      </div>
+      <div class="g-item" data-caption="AK Tattoo Entrance">
+        <img src="ak-tattoo-shop-entrance-anchorage-alaska-northern-lights.jpeg" alt="AK Tattoo shop entrance Anchorage Alaska — walk-ins welcome 409 W Northern Lights Blvd" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Shop Entrance</p><p class="g-cap-name">AK Tattoo</p></div>
+      </div>
+      <div class="g-item" data-caption="Shop Interior — Natural Light">
+        <img src="ak-tattoo-anchorage-interior-alaska-paintings-natural-light.jpeg" alt="AK Tattoo Anchorage interior — Alaska paintings on the wall natural light tattoo studio" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Shop Interior</p><p class="g-cap-name">Natural Light</p></div>
+      </div>
+      <div class="g-item" data-caption="Shop Exterior — Day">
+        <img src="ak-tattoo-exterior-daytime-anchorage-walk-in-tattoo-shop.jpeg" alt="AK Tattoo exterior daytime Anchorage — walk-in tattoo shop 409 W Northern Lights Blvd AK" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Shop Exterior</p><p class="g-cap-name">Walk-ins Welcome</p></div>
+      </div>
+      <div class="g-item" data-caption="Shop Exterior — Night">
+        <img src="ak-tattoo-open-sign-night-anchorage-alaska-409-northern-lights.jpeg" alt="AK Tattoo Anchorage open sign at night — 409 W Northern Lights Blvd tattoo shop Alaska" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Shop Exterior</p><p class="g-cap-name">Night</p></div>
+      </div>
+      <div class="g-item" data-caption="AK Tattoo at Dusk">
+        <img src="ak-tattoo-shop-exterior-night-anchorage-alaska-409-northern-lights.jpeg" alt="AK Tattoo shop exterior night — walk-in tattoo studio 409 W Northern Lights Blvd Anchorage AK" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Shop Exterior</p><p class="g-cap-name">Dusk</p></div>
+      </div>
+      <div class="g-item" data-caption="Artist at Work">
+        <img src="cade-bennett-tattooing-ak-tattoo-anchorage-alaska-in-progress.jpeg" alt="Cade Bennett tattooing at AK Tattoo Anchorage Alaska — professional tattoo in progress" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">In Session</p><p class="g-cap-name">At Work</p></div>
+      </div>
+      <div class="g-item" data-caption="Flash Sheet">
+        <img src="tattoo-flash-sheet-ak-tattoo-anchorage-alaska-walk-in.jpeg" alt="Tattoo flash sheet available at AK Tattoo Anchorage — walk-in designs Alaska" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Flash</p><p class="g-cap-name">Flash Sheet</p></div>
+      </div>
+      <div class="g-item" data-caption="Studio Interior">
+        <img src="ak-tattoo-studio-interior-anchorage-alaska-professional-tattoo.jpeg" alt="AK Tattoo studio interior natural light Anchorage Alaska — professional tattooing" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Studio</p><p class="g-cap-name">Interior Light</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ARTIST -->
+  <div class="wrap">
+    <span class="sec-label reveal">The Artist</span>
+    <hr class="sec-divider">
+  </div>
+  <div class="wrap">
+    <div class="gallery-grid reveal" id="artistGrid">
+      <div class="g-item" data-caption="Cade at the Station">
+        <img src="cade-bennett-tattooing-station-anchorage-alaska-flash-sheets.jpeg" alt="Cade Bennett tattooing at his station AK Tattoo Anchorage — flash sheets Alaska paintings" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">In Session</p><p class="g-cap-name">At the Station</p></div>
+      </div>
+      <div class="g-item" data-caption="The Team at AK Tattoo">
+        <img src="ak-tattoo-anchorage-team-artists-studio-northern-lights-blvd.jpeg" alt="AK Tattoo Anchorage team at work — tattoo artists studio 409 W Northern Lights Blvd Alaska" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">AK Tattoo</p><p class="g-cap-name">The Team</p></div>
+      </div>
+      <div class="g-item" data-caption="Cade Bennett">
+        <img src="cade-bennett-tattoo-artist-anchorage-alaska-ak-tattoo-station.jpeg" alt="Cade Bennett tattoo artist at AK Tattoo Anchorage Alaska — station with Alaska paintings" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Artist</p><p class="g-cap-name">Cade Bennett</p></div>
+      </div>
+      <div class="g-item" data-caption="Painting the Kenai">
+        <img src="cade-bennett-plein-air-painting-alaska-tattoo-artist-anchorage.jpeg" alt="Cade Bennett plein air painting Alaska river — fine art background tattoo artist Anchorage AK" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Plein Air</p><p class="g-cap-name">Painting the Kenai</p></div>
+      </div>
+      <div class="g-item" data-caption="Overhead — Tattooing">
+        <img src="cade-bennett-tattooing-overhead-anchorage-alaska-ak-tattoo.jpeg" alt="Cade Bennett tattooing overhead angle AK Tattoo Anchorage — focused tattoo artist Alaska" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">In Session</p><p class="g-cap-name">Focused</p></div>
+      </div>
+      <div class="g-item" data-caption="Close Up — Tattooing">
+        <img src="cade-bennett-tattooing-close-up-anchorage-alaska-ak-tattoo.jpeg" alt="Cade Bennett close up tattooing Anchorage Alaska — AK Tattoo tattoo artist in action" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">In Session</p><p class="g-cap-name">Close Up</p></div>
+      </div>
+      <div class="g-item" data-caption="Plein Air — Lake">
+        <img src="cade-bennett-painting-alaska-mountain-lake-anchorage-tattoo-artist.jpeg" alt="Cade Bennett painting Alaska mountain lake plein air — fine art tattoo artist Anchorage AK" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">Plein Air</p><p class="g-cap-name">Mountain Lake</p></div>
+      </div>
+      <div class="g-item" data-caption="AK Tattoo Sign">
+        <img src="cade-bennett-ak-tattoo-sign-anchorage-alaska-tattoo-artist.jpeg" alt="Cade Bennett in front of AK Tattoo sign Anchorage Alaska — tattoo artist 907" loading="lazy">
+        <div class="g-cap"><p class="g-cap-style">AK Tattoo</p><p class="g-cap-name">Anchorage, AK</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOOK CTA -->
+  <div class="book-band reveal">
+    <h2>READY TO<br><span>GET TATTOOED?</span></h2>
+    <div class="book-band-links">
+      <a href="index.html#booking" class="btn-sweep btn-sweep-dark"><span>Book or Walk In</span></a>
+      <a href="https://instagram.com/cade_tattooing_alaska" target="_blank" rel="noopener" class="bb-secondary">@cade_tattooing_alaska ↗</a>
+    </div>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <span class="ft-name">Cade Bennett Tattoo</span>
+  <div class="ft-links">
+    <a href="https://instagram.com/cade_tattooing_alaska" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://linktr.ee/cadebennett" target="_blank" rel="noopener">Linktree</a>
+    <a href="index.html">Home</a>
+    <a href="index.html#booking">Book</a>
+    <a href="tel:+19077485922">Call</a>
+  </div>
+  <p class="ft-copy">© 2026 Cade Bennett. Alaska wildlife & landscape tattoos. AK Tattoo — 409 W Northern Lights Blvd, Anchorage AK 99503. Walk-ins welcome Mon–Sat 12–6pm.</p>
+</footer>
+
+<script>
+// ── Scroll reveal
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target);} });
+}, {threshold:0.06});
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+// ── Lightbox
+const lb        = document.getElementById('lightbox');
+const lbImg     = document.getElementById('lbImg');
+const lbClose   = document.getElementById('lbClose');
+const lbPrev    = document.getElementById('lbPrev');
+const lbNext    = document.getElementById('lbNext');
+const lbCaption = document.getElementById('lbCaption');
+const lbCounter = document.getElementById('lbCounter');
+
+// Collect all gallery images in DOM order
+const allItems = () => [...document.querySelectorAll('.g-item')];
+let current = 0;
+
+function openLightbox(index) {
+  const items = allItems();
+  current = index;
+  const img = items[index].querySelector('img');
+  const cap = items[index].dataset.caption || '';
+  lbImg.src = img.src;
+  lbImg.alt = img.alt;
+  lbCaption.textContent = cap;
+  lbCounter.textContent = (index + 1) + ' / ' + items.length;
+  lb.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox() {
+  lb.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+function navigate(dir) {
+  const items = allItems();
+  current = (current + dir + items.length) % items.length;
+  lbImg.classList.add('fading');
+  setTimeout(() => {
+    const img = items[current].querySelector('img');
+    lbImg.src = img.src;
+    lbImg.alt = img.alt;
+    lbCaption.textContent = items[current].dataset.caption || '';
+    lbCounter.textContent = (current + 1) + ' / ' + items.length;
+    lbImg.classList.remove('fading');
+  }, 180);
+}
+
+// Attach click to all grid items
+document.querySelectorAll('.g-item').forEach((item, i) => {
+  item.addEventListener('click', () => openLightbox(i));
+});
+
+lbClose.addEventListener('click', closeLightbox);
+lbPrev.addEventListener('click', (e) => { e.stopPropagation(); navigate(-1); });
+lbNext.addEventListener('click', (e) => { e.stopPropagation(); navigate(1); });
+
+// Click backdrop to close
+lb.addEventListener('click', (e) => {
+  if (e.target === lb) closeLightbox();
+});
+
+// Keyboard navigation
+document.addEventListener('keydown', (e) => {
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'ArrowLeft'  || e.key === 'ArrowUp')   navigate(-1);
+  if (e.key === 'ArrowRight' || e.key === 'ArrowDown')  navigate(1);
+  if (e.key === 'Escape') closeLightbox();
+});
+
+// Touch swipe — ignores pinch-zoom (2+ fingers)
+let touchStartX = 0;
+let touchStartY = 0;
+let isPinching  = false;
+
+lb.addEventListener('touchstart', e => {
+  if (e.touches.length > 1) {
+    isPinching = true;   // two or more fingers — pinch gesture, not swipe
+    return;
+  }
+  isPinching   = false;
+  touchStartX  = e.touches[0].clientX;
+  touchStartY  = e.touches[0].clientY;
+}, {passive:true});
+
+lb.addEventListener('touchmove', e => {
+  if (e.touches.length > 1) isPinching = true;  // second finger joined mid-gesture
+}, {passive:true});
+
+lb.addEventListener('touchend', e => {
+  if (isPinching) {
+    // reset once all fingers are lifted
+    if (e.touches.length === 0) isPinching = false;
+    return;
+  }
+  const dx = e.changedTouches[0].clientX - touchStartX;
+  const dy = e.changedTouches[0].clientY - touchStartY;
+  // only navigate if horizontal movement dominates (not a scroll)
+  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) {
+    navigate(dx < 0 ? 1 : -1);
+  }
+});
+</script>
+</body>
+</html>
